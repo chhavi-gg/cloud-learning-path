@@ -1,6 +1,6 @@
 # Cloud Learning Path
 
-![Ten steps climbing across AWS, Azure and Google Cloud](docs/cover.jpg)
+![Ten builds, from a budget alert to hosting an agent](docs/cover.jpg)
 
 Ten small builds that teach the cloud on AWS, Azure or Google Cloud. The steps are the same on all three, so what you learn on one carries over.
 
